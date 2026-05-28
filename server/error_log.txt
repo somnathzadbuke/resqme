@@ -1,0 +1,7 @@
+TypeError: next is not a function
+    at model.<anonymous> (D:\resqme\server\models\User.js:56:5)
+    at async Kareem.execPre (D:\resqme\server\node_modules\kareem\index.js:70:24)
+    at async model.$__save (D:\resqme\server\node_modules\mongoose\lib\model.js:397:5)
+    at async model.save (D:\resqme\server\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (D:\resqme\server\node_modules\mongoose\lib\model.js:2754:5)
+    at async run ([eval]:10:5)

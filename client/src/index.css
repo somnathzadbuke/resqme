@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* ── Custom Theme ────────────────────────────────────────────── */
+@theme {
+  --color-navy-50:  #eef2f7;
+  --color-navy-100: #d5dfec;
+  --color-navy-200: #afc2db;
+  --color-navy-300: #7e9dc4;
+  --color-navy-400: #5479a8;
+  --color-navy-500: #3b5f8a;
+  --color-navy-600: #2e4a6b;
+  --color-navy-700: #1e3a5f;
+  --color-navy-800: #162b47;
+  --color-navy-900: #0e1c30;
+
+  --color-emergency-50:  #fef2f2;
+  --color-emergency-100: #fde3e3;
+  --color-emergency-200: #fbc5c5;
+  --color-emergency-300: #f69999;
+  --color-emergency-400: #ef6464;
+  --color-emergency-500: #e63946;
+  --color-emergency-600: #cf1f2e;
+  --color-emergency-700: #ae1723;
+  --color-emergency-800: #8f1621;
+  --color-emergency-900: #771821;
+
+  --color-sky-50:  #f0f7fa;
+  --color-sky-100: #d9edf5;
+  --color-sky-200: #b3dcea;
+  --color-sky-300: #7fc4db;
+  --color-sky-400: #5aadca;
+  --color-sky-500: #457b9d;
+  --color-sky-600: #376283;
+  --color-sky-700: #2d4e6a;
+  --color-sky-800: #264158;
+  --color-sky-900: #1e3549;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ── Base Styles ─────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Animations ──────────────────────────────────────────────── */
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(230, 57, 70, 0.4); }
+  50%      { box-shadow: 0 0 20px 8px rgba(230, 57, 70, 0.15); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.7s ease-out both;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2.5s ease-in-out infinite;
+}
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* ── Glass Card ──────────────────────────────────────────────── */
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+}

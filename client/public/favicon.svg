@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e63946"/>
+      <stop offset="100%" stop-color="#cf1f2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
+  <!-- QR-style icon -->
+  <rect x="5" y="5" width="9" height="9" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="18" y="5" width="9" height="9" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="5" y="18" width="9" height="9" rx="1.5" fill="white" opacity="0.95"/>
+  <!-- Bottom-right QR dots -->
+  <rect x="18" y="18" width="4" height="4" rx="0.8" fill="white" opacity="0.9"/>
+  <rect x="23.5" y="23.5" width="4" height="4" rx="0.8" fill="white" opacity="0.9"/>
+  <rect x="18" y="23.5" width="2" height="2" rx="0.5" fill="white" opacity="0.7"/>
+  <rect x="23.5" y="18" width="2" height="2" rx="0.5" fill="white" opacity="0.7"/>
+  <!-- Inner squares -->
+  <rect x="7.5" y="7.5" width="4" height="4" rx="0.8" fill="#cf1f2e"/>
+  <rect x="20.5" y="7.5" width="4" height="4" rx="0.8" fill="#cf1f2e"/>
+  <rect x="7.5" y="20.5" width="4" height="4" rx="0.8" fill="#cf1f2e"/>
+</svg>
